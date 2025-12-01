@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowUp Salon - Beauty & Style</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Simple smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-full bg-gradient-to-tr from-fuchsia-500 to-cyan-400 flex items-center justify-center text-xl font-bold">
+          G
+        </div>
+        <div>
+          <h1 class="text-lg font-semibold tracking-wide">GlowUp Salon</h1>
+          <p class="text-xs text-slate-400">Beauty • Hair • Makeup</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#home" class="hover:text-fuchsia-400">Home</a>
+        <a href="#pricing" class="hover:text-fuchsia-400">Pricing</a>
+        <a href="#offers" class="hover:text-fuchsia-400">Offers</a>
+        <a href="#gallery" class="hover:text-fuchsia-400">Gallery</a>
+        <a href="#booking" class="hover:text-fuchsia-400">Booking</a>
+        <a href="#contact" class="hover:text-fuchsia-400">Contact</a>
+      </nav>
+
+      <a href="tel:+919999999999"
+         class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-fuchsia-500 hover:bg-fuchsia-600 text-sm font-semibold shadow-lg shadow-fuchsia-500/30">
+        Call Now
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <!-- Left -->
+      <div>
+        <p class="text-xs uppercase tracking-[0.3em] text-fuchsia-400 mb-3">Premium Salon Experience</p>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-4">
+          Look <span class="text-fuchsia-400">Gorgeous</span> Every Day
+        </h2>
+        <p class="text-slate-300 mb-6">
+          Hair, skin & makeup services by professional stylists. Book online in seconds and let us take care of the rest.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <button
+            id="heroBookBtn"
+            class="px-5 py-2.5 rounded-full bg-fuchsia-500 hover:bg-fuchsia-600 text-sm font-semibold shadow-lg shadow-fuchsia-500/40">
+            Book via WhatsApp
+          </button>
+          <a href="tel:+919999999999"
+             class="px-5 py-2.5 rounded-full border border-slate-600 hover:border-fuchsia-400 text-sm font-semibold">
+            Call for Appointment
+          </a>
+        </div>
+
+        <div class="mt-6 flex flex-wrap gap-6 text-xs text-slate-400">
+          <p>🕒 Mon–Sun: 10:00 AM – 9:00 PM</p>
+          <p>📍 Near City Center, Your Area</p>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="relative">
+        <div class="w-full h-72 md:h-96 rounded-3xl overflow-hidden border border-slate-800 shadow-2xl shadow-fuchsia-500/20">
+          <img
+            src="https://images.pexels.com/photos/3738341/pexels-photo-3738341.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Salon"
+            class="w-full h-full object-cover">
+        </div>
+        <div class="absolute -bottom-6 -left-4 bg-slate-900/90 border border-fuchsia-500/50 rounded-2xl px-4 py-3 text-xs shadow-xl">
+          ⭐ 4.9/5 Rated by 500+ Happy Clients
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-16 border-t border-slate-800 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-2">Pricing</h3>
+      <p class="text-slate-400 mb-8">Transparent & affordable packages for all your beauty needs.</p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="border border-slate-800 rounded-3xl p-6 bg-slate-900/60">
+          <h4 class="font-semibold text-lg mb-2">Hair Care</h4>
+          <p class="text-slate-400 text-sm mb-4">Cut, style & treatments for every hair type.</p>
+          <ul class="text-sm text-slate-300 space-y-2 mb-4">
+            <li>💇‍♀️ Haircut (Women) — ₹499</li>
+            <li>💇 Haircut (Men) — ₹249</li>
+            <li>🎨 Hair Color — from ₹1499</li>
+            <li>🧴 Hair Spa — from ₹999</li>
+          </ul>
+          <button
+            class="book-service-btn text-xs px-4 py-2 rounded-full bg-fuchsia-500 hover:bg-fuchsia-600 font-semibold"
+            data-service="Hair Care Package">
+            Book Hair Service
+          </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="border border-fuchsia-500 rounded-3xl p-6 bg-slate-900 shadow-lg shadow-fuchsia-500/30">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-fuchsia-400 mb-2">Most Popular</p>
+          <h4 class="font-semibold text-lg mb-2">Bridal / Party Makeup</h4>
+          <p class="text-slate-400 text-sm mb-4">Get ready for your big day with our premium makeup services.</p>
+          <ul class="text-sm text-slate-300 space-y-2 mb-4">
+            <li>👰 Bridal Makeup — from ₹7999</li>
+            <li>💃 Party Makeup — from ₹1999</li>
+            <li>💄 Engagement Look — from ₹3999</li>
+          </ul>
+          <button
+            class="book-service-btn text-xs px-4 py-2 rounded-full bg-fuchsia-500 hover:bg-fuchsia-600 font-semibold"
+            data-service="Bridal / Party Makeup">
+            Book Makeup
+          </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="border border-slate-800 rounded-3xl p-6 bg-slate-900/60">
+          <h4 class="font-semibold text-lg mb-2">Skin & Spa</h4>
+          <p class="text-slate-400 text-sm mb-4">Relaxing facials & spa packages.</p>
+          <ul class="text-sm text-slate-300 space-y-2 mb-4">
+            <li>✨ Clean-up — from ₹799</li>
+            <li>🌸 Facial — from ₹1499</li>
+            <li>🧖 Body Spa — from ₹2499</li>
+          </ul>
+          <button
+            class="book-service-btn text-xs px-4 py-2 rounded-full bg-fuchsia-500 hover:bg-fuchsia-600 font-semibold"
+            data-service="Skin & Spa Package">
+            Book Skin / Spa
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers Section -->
+  <section id="offers" class="py-16 border-t border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+        <div>
+          <h3 class="text-3xl font-bold mb-2">Special Offers</h3>
+          <p class="text-slate-400">Limited-time deals to pamper yourself without breaking the bank.</p>
+        </div>
+        <p class="text-xs text-slate-400 italic">* T&amp;C apply. Show this page at the salon to redeem.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="border border-emerald-500/60 rounded-3xl p-5 bg-slate-900/70">
+          <p class="text-xs text-emerald-400 mb-1">Flat 20% Off</p>
+          <h4 class="font-semibold mb-1">New Customer Offer</h4>
+          <p class="text-slate-300 text-sm mb-3">Get 20% off on your first visit on any service above ₹999.</p>
+          <button
+            class="offer-btn text-xs px-4 py-2 rounded-full border border-emerald-500 text-emerald-300 hover:bg-emerald-500 hover:text-slate-900 font-semibold"
+            data-offer="New Customer - 20% Off">
+            Claim via WhatsApp
+          </button>
+        </div>
+
+        <div class="border border-fuchsia-500/60 rounded-3xl p-5 bg-slate-900/70">
+          <p class="text-xs text-fuchsia-400 mb-1">Combo Deal</p>
+          <h4 class="font-semibold mb-1">Haircut + Facial</h4>
+          <p class="text-slate-300 text-sm mb-3">Get Haircut + Facial combo starting at just ₹1999.</p>
+          <button
+            class="offer-btn text-xs px-4 py-2 rounded-full border border-fuchsia-500 text-fuchsia-300 hover:bg-fuchsia-500 hover:text-slate-900 font-semibold"
+            data-offer="Haircut + Facial Combo Offer">
+            Book Combo
+          </button>
+        </div>
+
+        <div class="border border-cyan-500/60 rounded-3xl p-5 bg-slate-900/70">
+          <p class="text-xs text-cyan-400 mb-1">Happy Hours</p>
+          <h4 class="font-semibold mb-1">Weekday 12–4 PM</h4>
+          <p class="text-slate-300 text-sm mb-3">Additional 10% off on weekdays between 12–4 PM.</p>
+          <button
+            class="offer-btn text-xs px-4 py-2 rounded-full border border-cyan-500 text-cyan-300 hover:bg-cyan-500 hover:text-slate-900 font-semibold"
+            data-offer="Weekday Happy Hours Offer">
+            Check Availability
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-16 border-t border-slate-800 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-2">Gallery</h3>
+      <p class="text-slate-400 mb-8">A glimpse of our work & ambience.</p>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <!-- Replace image URLs with your own -->
+        <div class="overflow-hidden rounded-2xl border border-slate-800">
+          <img src="https://images.pexels.com/photos/3738345/pexels-photo-3738345.jpeg?auto=compress&cs=tinysrgb&w=800"
+               alt="Hair styling"
+               class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300" />
+        </div>
+
+        <div class="overflow-hidden rounded-2xl border border-slate-800">
+          <img src="https://images.pexels.com/photos/3738355/pexels-photo-3738355.jpeg?auto=compress&cs=tinysrgb&w=800"
+               alt="Makeup"
+               class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300" />
+        </div>
+
+        <div class="overflow-hidden rounded-2xl border border-slate-800">
+          <img src="https://images.pexels.com/photos/3738342/pexels-photo-3738342.jpeg?auto=compress&cs=tinysrgb&w=800"
+               alt="Salon Interior"
+               class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300" />
+        </div>
+
+        <div class="overflow-hidden rounded-2xl border border-slate-800">
+          <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800"
+               alt="Hair care"
+               class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300" />
+        </div>
+
+        <div class="overflow-hidden rounded-2xl border border-slate-800">
+          <img src="https://images.pexels.com/photos/3738097/pexels-photo-3738097.jpeg?auto=compress&cs=tinysrgb&w=800"
+               alt="Spa"
+               class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300" />
+        </div>
+
+        <div class="overflow-hidden rounded-2xl border border-slate-800">
+          <img src="https://images.pexels.com/photos/3738073/pexels-photo-3738073.jpeg?auto=compress&cs=tinysrgb&w=800"
+               alt="Salon ambience"
+               class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking & Enquiry Section -->
+  <section id="booking" class="py-16 border-t border-slate-800 bg-gradient-to-tr from-slate-950 via-slate-900 to-slate-950">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+      <!-- Booking Form -->
+      <div class="border border-fuchsia-500/60 rounded-3xl bg-slate-950/80 p-6">
+        <h3 class="text-2xl font-bold mb-2">Online Booking</h3>
+        <p class="text-slate-400 text-sm mb-5">Fill the form and we’ll confirm your appointment on WhatsApp.</p>
+
+        <form id="bookingForm" class="space-y-3 text-sm">
+          <div>
+            <label class="block mb-1 text-slate-300">Name</label>
+            <input type="text" name="name" required
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500" />
+          </div>
+
+          <div>
+            <label class="block mb-1 text-slate-300">Mobile Number</label>
+            <input type="tel" name="phone" required
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500" />
+          </div>
+
+          <div>
+            <label class="block mb-1 text-slate-300">Service</label>
+            <select name="service" required
+                    class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500">
+              <option value="">Select service</option>
+              <option>Haircut</option>
+              <option>Hair Color</option>
+              <option>Facial</option>
+              <option>Bridal Makeup</option>
+              <option>Party Makeup</option>
+              <option>Spa</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block mb-1 text-slate-300">Preferred Date</label>
+              <input type="date" name="date" required
+                     class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500" />
+            </div>
+            <div>
+              <label class="block mb-1 text-slate-300">Time</label>
+              <input type="time" name="time" required
+                     class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block mb-1 text-slate-300">Note (optional)</label>
+            <textarea name="note" rows="2"
+                      class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500"
+                      placeholder="Any special request..."></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full mt-2 px-4 py-2.5 rounded-full bg-fuchsia-500 hover:bg-fuchsia-600 font-semibold shadow-lg shadow-fuchsia-500/40">
+            Send Booking on WhatsApp
+          </button>
+        </form>
+      </div>
+
+      <!-- Enquiry Form -->
+      <div class="border border-slate-800 rounded-3xl bg-slate-950/80 p-6">
+        <h3 class="text-2xl font-bold mb-2">Quick Enquiry</h3>
+        <p class="text-slate-400 text-sm mb-5">Ask about prices, availability, bridal packages etc.</p>
+
+        <form id="enquiryForm" class="space-y-3 text-sm">
+          <div>
+            <label class="block mb-1 text-slate-300">Name</label>
+            <input type="text" name="name" required
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500" />
+          </div>
+
+          <div>
+            <label class="block mb-1 text-slate-300">Question / Message</label>
+            <textarea name="message" rows="4" required
+                      class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-fuchsia-500"
+                      placeholder="Hi, I want to know about..."></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full mt-2 px-4 py-2.5 rounded-full border border-slate-600 hover:border-fuchsia-500 font-semibold">
+            Send Enquiry on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map Section -->
+  <section id="contact" class="py-16 border-t border-slate-800 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+      <!-- Contact details -->
+      <div>
+        <h3 class="text-3xl font-bold mb-3">Contact & Location</h3>
+        <p class="text-slate-400 mb-6">Reach out for bookings, collaborations, or any queries.</p>
+
+        <div class="space-y-3 text-sm">
+          <p>📞 <a href="tel:+919999999999" class="text-fuchsia-400 hover:underline">+91 99999 99999</a></p>
+          <p>📲 WhatsApp: <a href="https://wa.me/919999999999" target="_blank" class="text-fuchsia-400 hover:underline">Chat Now</a></p>
+          <p>📧 <a href="mailto:info@glowupsalon.com" class="text-fuchsia-400 hover:underline">info@glowupsalon.com</a></p>
+          <p>📍 GlowUp Salon, Near City Center, Your Area, Your City</p>
+        </div>
+
+        <div class="mt-6">
+          <p class="text-sm text-slate-400 mb-2">Follow us</p>
+          <div class="flex gap-3 text-sm">
+            <a href="https://instagram.com" target="_blank" class="px-3 py-1.5 rounded-full border border-slate-700 hover:border-fuchsia-500">
+              Instagram
+            </a>
+            <a href="https://facebook.com" target="_blank" class="px-3 py-1.5 rounded-full border border-slate-700 hover:border-fuchsia-500">
+              Facebook
+            </a>
+            <a href="https://www.google.com/maps" target="_blank" class="px-3 py-1.5 rounded-full border border-slate-700 hover:border-fuchsia-500">
+              Google Reviews
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Map -->
+      <div class="h-72 md:h-80 rounded-3xl overflow-hidden border border-slate-800">
+        <!-- Replace src with your actual Google Maps embed link -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.598959453813!2d72.833!3d19.1197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sSalon!5e0!3m2!1sen!2sin!4v1700000000000"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p>© <span id="year"></span> GlowUp Salon. All rights reserved.</p>
+      <p>Made with ❤️ for beautiful people.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floatingWhatsApp"
+     href="https://wa.me/919999999999"
+     target="_blank"
+     class="fixed bottom-4 right-4 px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-sm font-semibold shadow-lg shadow-emerald-500/40 flex items-center gap-2">
+    <span>WhatsApp</span> 💬
+  </a>
+
+  <!-- JavaScript -->
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Your salon WhatsApp number (with country code, no + sign in URL)
+    const WHATSAPP_NUMBER = "919999999999";
+
+    // Helper: open WhatsApp with message
+    function openWhatsApp(message) {
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+
+    // Hero button click -> generic booking message
+    document.getElementById("
